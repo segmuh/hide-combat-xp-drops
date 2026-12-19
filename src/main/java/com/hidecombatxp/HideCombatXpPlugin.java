@@ -30,9 +30,9 @@ import net.runelite.client.plugins.PluginDescriptor;
 
 @Slf4j
 @PluginDescriptor(
-	name = "Hide Combat XP Drops",
-	description = "Hides XP drops and the top XP bar/counter for Attack, Strength, Defence, Ranged, Magic and Hitpoints. Prayer and non-combat skills are untouched.",
-	tags = {"xp", "drop", "xpdrop", "experience", "hide", "combat", "prayer", "bar"}
+	name = "Hide Combat XP Progress Bars",
+	description = "Hides the top XP bar/counter for Attack, Strength, Defence, Ranged, Magic and Hitpoints. Combat XP drops can also be hidden. Prayer and non-combat skills are untouched.",
+	tags = {"xp", "drop", "xpdrop", "experience", "hide", "combat", "prayer", "bar", "progress"}
 )
 public class HideCombatXpPlugin extends Plugin
 {
@@ -105,7 +105,7 @@ public class HideCombatXpPlugin extends Plugin
 		previousXp.clear();
 		lastXpSkill = null;
 		trackerHiddenByUs = false;
-		log.debug("Hide Combat XP Drops started");
+		log.debug("Hide Combat XP Progress Bars started");
 	}
 
 	@Override
@@ -131,7 +131,7 @@ public class HideCombatXpPlugin extends Plugin
 		});
 		previousXp.clear();
 		lastXpSkill = null;
-		log.debug("Hide Combat XP Drops stopped");
+		log.debug("Hide Combat XP Progress Bars stopped");
 	}
 
 	@Subscribe

@@ -12,7 +12,7 @@ public interface HideCombatXpConfig extends Config
 
 	@ConfigSection(
 		name = "Skills to hide",
-		description = "Choose which combat skills' XP drops and XP bar are hidden. Prayer is never hidden.",
+		description = "Choose which combat skills' XP bar and optional XP drops are hidden. Prayer is never hidden.",
 		position = 10
 	)
 	String skillsSection = "skills";
@@ -25,7 +25,7 @@ public interface HideCombatXpConfig extends Config
 	)
 	default boolean hideXpDrops()
 	{
-		return true;
+		return false;
 	}
 
 	@ConfigItem(
